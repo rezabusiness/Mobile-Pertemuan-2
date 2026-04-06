@@ -34,4 +34,5 @@ Berikut merupakan dokumentasi tampilan aplikasi:
 
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d0e9f3b5-c5e5-4ebc-adb9-90e4d760c144" />
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/97b78773-f4a3-49a0-abcc-5a020dd2723c" />
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/35526bd2-dcde-4c74-9084-3c514baae215" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d240eda2-8157-45da-895f-105c1f2f658b" />
+
